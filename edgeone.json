@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/share/-SphTXO8R9c9rWkwo2t0B"
+    }
+  ]
+}
